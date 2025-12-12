@@ -16,6 +16,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		78CE10EC2EEC4A1400BC4151 /* week4 copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "week4 copy-Info.plist"; path = "/Users/hyunseo/Documents/HanHyunseo-practice/week4 copy-Info.plist"; sourceTree = "<absolute>"; };
+		78CE10F22EEC4B2300BC4151 /* week7.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = week7.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78DB693F2ED057C40086E118 /* week1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = week1.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78DB69782ED0602A0086E118 /* week2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = week2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78DB69A12ED062010086E118 /* week3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = week3.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -78,6 +80,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		78CE10F32EEC4B2300BC4151 /* week7 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = week7;
+			sourceTree = "<group>";
+		};
 		78DB69412ED057C40086E118 /* week1 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -123,6 +130,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		78CE10EF2EEC4B2300BC4151 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		78DB693C2ED057C40086E118 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -168,7 +182,9 @@
 				78DB69792ED0602A0086E118 /* week2 */,
 				78DB69A22ED062010086E118 /* week3 */,
 				78DB69D42ED064BC0086E118 /* week4 */,
+				78CE10F32EEC4B2300BC4151 /* week7 */,
 				78DB69CA2ED064530086E118 /* Frameworks */,
+				78CE10EC2EEC4A1400BC4151 /* week4 copy-Info.plist */,
 				78DB69402ED057C40086E118 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -180,6 +196,7 @@
 				78DB69782ED0602A0086E118 /* week2.app */,
 				78DB69A12ED062010086E118 /* week3.app */,
 				78DB69D32ED064BC0086E118 /* week4.app */,
+				78CE10F22EEC4B2300BC4151 /* week7.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -194,6 +211,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		78CE10F12EEC4B2300BC4151 /* week7 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78CE10FA2EEC4B2500BC4151 /* Build configuration list for PBXNativeTarget "week7" */;
+			buildPhases = (
+				78CE10EE2EEC4B2300BC4151 /* Sources */,
+				78CE10EF2EEC4B2300BC4151 /* Frameworks */,
+				78CE10F02EEC4B2300BC4151 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				78CE10F32EEC4B2300BC4151 /* week7 */,
+			);
+			name = week7;
+			packageProductDependencies = (
+			);
+			productName = week7;
+			productReference = 78CE10F22EEC4B2300BC4151 /* week7.app */;
+			productType = "com.apple.product-type.application";
+		};
 		78DB693E2ED057C40086E118 /* week1 */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 78DB69522ED057C50086E118 /* Build configuration list for PBXNativeTarget "week1" */;
@@ -296,9 +335,12 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1640;
+				LastSwiftUpdateCheck = 2610;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
+					78CE10F12EEC4B2300BC4151 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
 					78DB693E2ED057C40086E118 = {
 						CreatedOnToolsVersion = 16.4;
 					};
@@ -335,11 +377,19 @@
 				78DB69772ED0602A0086E118 /* week2 */,
 				78DB69A02ED062010086E118 /* week3 */,
 				78DB69D22ED064BC0086E118 /* week4 */,
+				78CE10F12EEC4B2300BC4151 /* week7 */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		78CE10F02EEC4B2300BC4151 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		78DB693D2ED057C40086E118 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -371,6 +421,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		78CE10EE2EEC4B2300BC4151 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		78DB693B2ED057C40086E118 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -402,6 +459,70 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		78CE10FB2EEC4B2500BC4151 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hhyunseo.week7;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		78CE10FC2EEC4B2500BC4151 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = hhyunseo.week7;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		78DB69532ED057C50086E118 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -732,6 +853,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		78CE10FA2EEC4B2500BC4151 /* Build configuration list for PBXNativeTarget "week7" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78CE10FB2EEC4B2500BC4151 /* Debug */,
+				78CE10FC2EEC4B2500BC4151 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		78DB693A2ED057C40086E118 /* Build configuration list for PBXProject "SOPT-37th-seminar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
